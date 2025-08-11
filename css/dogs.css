@@ -1,0 +1,151 @@
+body{
+    background-color: #e3f1f3;
+}
+/* nav bar */
+.navbar a{
+ text-decoration:none ;
+ margin-left:50px;
+ color:white;
+ font-size: 20px;
+}
+.navbar{
+     border:1px solid #15757B;
+     background-color: #15757B;
+     padding:20px;
+}
+@media(max-width:767px){
+ .navbar a{
+ margin-left:20px;
+ font-size: 10px;
+}
+.navbar{
+     padding:10px;
+}   
+}
+@media ((min-width:768px) and (max-width:1024px)){
+    .navbar a{
+ margin-left:10px;
+ font-size: 20px;
+}
+.navbar{
+     padding:10px;
+}   
+}
+.doggy{
+    font-size: 3rem;
+text-align: center;
+}
+/* top bar */
+.heading{
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+}
+.dogg{
+    display:flex;
+flex-direction: row;
+gap:20px;
+border: 1px solid black;
+width:200px;
+margin-left:100px;
+background-color: white;
+}
+.dogg h1{
+    text-align: center;
+}
+
+/* All page images */
+  .shopitem{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:50px;
+    margin-top:100px;
+  }
+  .item{
+    border:1px solid black;
+    height:500px;
+    width:350px;
+    margin-left:50px;
+background-color: white;
+border-radius:10px;
+line-height:10px;
+  }
+.item img{
+    border:1px solid black;
+ border-radius:10px;
+    margin:50px;
+    margin-bottom:0;
+}
+.rate img{
+    border:none;
+    margin-left:100px;
+    margin-top:5px;
+}
+.item p{
+    margin-left:50px;
+    font-size:30px; 
+    margin-top:10px;
+}
+.cart{
+    text-align: center;
+    margin-left:50px;
+    border:1px solid red;
+    background-color:red;
+    border-radius:20px;
+height:50px;
+width:250px;
+font-size:20px;
+margin-bottom:10px;
+}
+@media(max-width:767px){
+   .shopitem{
+    display:grid;
+    grid-template-columns:repeat(1,1fr);
+    gap:50px;
+    margin-left:100px;
+  } 
+}
+@media((min-width:768px) and (max-width:1024px)){
+.shopitem{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    margin-left:10px;
+  } 
+}
+/*pink layer*/
+.pink{
+    display:flex;
+    flex-direction:row;
+gap:700px;
+border:1px solid pink;
+margin:30px;
+margin-top:80px;
+padding:50px;
+background:linear-gradient(to right, rgb(226, 133, 149),rgb(243, 195, 203),rgb(226, 139, 154));
+}
+.pink h1{
+    font-size:3rem;
+    text-shadow: 2px 2px 3px yellow;
+}
+/*last page*/
+.lastpage{
+display:flex;
+flex-direction: row;
+gap:100px;
+font-size:20px;
+padding-left:100px;
+background-color: #15757B;
+color:white;
+padding-top:50px;
+margin-top:50px;
+}
+.sectiono h3{
+    border:1px solid grey;
+    background-color: white;
+    color:black;
+    border-radius: 10px;
+}
+.sectiono a{
+    text-decoration: none;
+    color:white;
+}

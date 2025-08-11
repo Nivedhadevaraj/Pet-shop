@@ -1,0 +1,459 @@
+body{
+    background-color:#cae1e2;
+}
+.header{
+    display:flex;
+    flex-direction:row;
+    gap:500px;
+    background-color: #2CBBC3;
+    border:1px solid #2CBBC3;
+}
+.animation{
+    gap:30px;
+    margin:10px;
+}
+.whitebar{
+    display:flex;
+    flex-direction:row;
+    gap:120px;
+    padding-left:20px;
+    border:1px solid black;
+    border-radius:10px;
+    background-color:white;
+    height:50px;
+    width:300px;
+    color:black;
+    margin:10px;
+}
+@media(max-width:767px){
+  .header{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    background-color: #2CBBC3;
+    border:1px solid #2CBBC3;
+} 
+.whitebar{
+    display:flex;
+    flex-direction:row;
+    gap:100px; 
+}
+.animation{
+    display:flex;
+    flex-direction:row;
+    margin-left:150px;
+}}
+@media ((min-width:768px) and (max-width:1024px)){
+  .header{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    background-color: #2CBBC3;
+    border:1px solid #2CBBC3;
+} 
+.whitebar{
+    display:flex;
+    flex-direction:row;
+    gap:100px; 
+}
+.animation{
+    display:flex;
+    flex-direction:row;
+}}
+/* nav bar */
+.navbar a{
+ text-decoration:none ;
+ margin-left:50px;
+ color:white;
+ font-size: 20px;
+}
+.navbar{
+     border:1px solid #15757B;
+     background-color: #15757B;
+     padding:20px;
+}
+@media(max-width:767px){
+ .navbar a{
+ margin-left:20px;
+ font-size: 10px;
+}
+.navbar{
+     padding:10px;
+}   
+}
+@media ((min-width:768px) and (max-width:1024px)){
+    .navbar a{
+ margin-left:10px;
+ font-size: 20px;
+}
+.navbar{
+     padding:10px;
+}   
+}
+/* homepage image */
+.homepage img{
+    width:100%;
+}
+/* circle images*/
+.imagesincircle{
+    display:grid;
+ grid-template-columns:repeat(6,1fr) ;
+ padding-top:50px;
+ background-color:#cae1e2 ;
+}
+.imagesincircle p{
+    margin-left:80px;
+    font-size: 20px;
+}
+.images img{
+    border:3px solid black;
+    border-radius:50%;
+    margin-left:50px;
+}
+@media(max-width:767px){
+   .imagesincircle{
+    display:grid;
+ grid-template-columns:repeat(2,1fr) ; 
+}
+}
+@media((min-width:768px) and (max-width:1024px)){
+ .imagesincircle{
+    display:grid;
+ grid-template-columns:repeat(3,1fr) ; 
+}   
+}
+/* complete care for dog */
+.carepage{
+    display:grid;
+grid-template-columns: repeat(4,1fr);
+margin-top:20px;
+}
+.caredog{
+   text-align:center;
+   font-size: 3rem;
+}
+.careitem{
+    position:relative;
+    border:1px solid black;
+    border-radius:20px;
+    width:250px;
+    height:100%;
+    background-color:white;
+    margin-left:50px;
+    overflow:hidden;
+}
+.semicircle{
+    background-color: red;
+    padding-left:70px;
+    margin-top:-120px;
+    margin-left:-10px;
+    border:1px  solid red;
+    border-radius:50%;
+    height:200px;
+    width:200px;
+}
+.semicircle p{
+    color:white;
+font-size: 20px;
+margin-top:140px;
+margin-left:20px;
+}
+.trapezoid{
+   background-color:navy;
+      color: white;
+      text-align: center;
+      padding:10px;
+      font-size:20px;
+  }
+  @media(max-width:767px){
+   .carepage{
+    display:grid;
+grid-template-columns: repeat(1,1fr);
+margin-top:20px;
+gap:20px;
+margin-left:120px;
+} 
+  }
+@media((min-width:768px) and (max-width:1024px)){
+   .carepage{
+    display:grid;
+grid-template-columns: repeat(2,1fr);
+margin-top:20px;
+gap:30px;
+}
+  }
+  /* toys shop */
+  .shopitem{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:50px;
+  }
+  .item{
+    border:1px solid black;
+    height:500px;
+    width:350px;
+    margin-left:50px;
+background-color: white;
+border-radius:10px;
+line-height:10px;
+  }
+.item img{
+    border:1px solid black;
+ border-radius:10px;
+    margin:50px;
+    margin-bottom:0;
+}
+.rate img{
+    border:none;
+    margin-left:100px;
+    margin-top:5px;
+}
+.item p{
+    margin-left:50px;
+    font-size:30px; 
+    margin-top:10px;
+}
+.cart{
+    text-align: center;
+    margin-left:50px;
+    border:1px solid red;
+    background-color:red;
+    border-radius:20px;
+height:50px;
+width:250px;
+font-size:20px;
+margin-bottom:10px;
+}
+@media(max-width:767px){
+   .shopitem{
+    display:grid;
+    grid-template-columns:repeat(1,1fr);
+    gap:50px;
+    margin-left:100px;
+  } 
+}
+@media((min-width:768px) and (max-width:1024px)){
+.shopitem{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    margin-left:10px;
+  } 
+}
+/*vaccination bar*/
+.gradient{
+    display:flex;
+    flex-direction: row;
+    gap:150px;
+    width:100%;
+    height:200px;
+    margin-top:150px;
+    border:1px solid black;
+    background:linear-gradient(to right,blue,rgb(53, 3, 53),rgb(189, 78, 97));
+}
+.gradient h1{
+    font-size:2.5rem;
+    padding-top:50px;
+    font-size:2.5 rem;
+}
+.midtext{
+    text-align: center;
+    margin-top:70px;
+}
+@media(max-width:767px){
+ .gradient{
+    gap:50px;
+    width:100%;
+    height:300px;
+} 
+} 
+@media((min-width:768px) and (max-width:1024px)){
+ .gradient{
+    gap:50px;
+    width:100%;
+    height:250px;
+}     
+}
+/*Dog or cat*/
+.dog{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:50px;
+    margin-top:100px;
+    background-color: #2CBBC3;
+    padding-top:300px;
+}
+.adoptbox{
+    width:350px;
+    height:500px;
+    text-align: center;
+    background-color: white;
+    margin-left:50px;
+}
+.adoptbox img{
+    margin:20px;
+}
+.adoptbox button{
+    background-color: red;
+    color:black;
+    height:50px;
+    border-radius:10px;
+    width:200px;
+    font-size:20px;
+}
+@media(max-width:767px){
+  .dog{
+    display:grid;
+    grid-template-columns:repeat(1,1fr);
+    gap:50px;
+    padding-left:100px;  
+}
+}
+@media((min-width:768px) and (max-width:1024px)){
+ .dog{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:50px;  
+}   
+}
+/* Review */
+.review{
+    display:flex;
+    flex-direction: row;
+    gap:500px;
+    background-color: white;
+    margin-top:50px;
+    padding:30px;
+   padding-left:100px;
+}
+.google{
+    border:1px solid black;
+    height:30px;
+    border-radius:10px;
+    width:300px;
+    background-color: #15757B;
+    color:white;
+    font-size:20px;
+    padding-bottom:20px;
+    text-align: center;
+}
+.reviewlist{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    background-color: white;
+}
+@media(max-width:767px){
+  .reviewlist{
+    display:grid;
+    grid-template-columns:repeat(1,1fr);
+    padding-left:200px;
+     gap:30px;
+  }
+  .review{
+    gap:200px;
+}  
+}
+@media((min-width:768px) and (max-width:1024px)){
+  .reviewlist{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    padding-left:50px;
+     gap:30px;
+  }
+  .review{
+    gap:200px;
+}  
+}
+/* Health expert */
+.health{
+    text-align: center;
+    margin-top:50px;
+}
+.expert{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+    padding-left:50px;
+}
+.sec h1{
+    padding-left:50px;
+}
+.viewore{
+   height:40px;
+   width:200px;
+margin-left:500px;
+color:white;
+background-color: #15757B;
+}
+/* Explore */
+.explore{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+}
+.exlopre{
+    text-align: center;
+    margin:100px;
+    font-size:3rem;
+}
+.buffy{
+    display:flex;
+    flex-direction: row;
+    gap:50px;
+    border:1px solid #15757B;
+    border-radius:20px;
+    width:500px;
+    height:150px;
+   padding:30px;
+}
+.buffy p{
+    font-size:20px;
+}
+@media(max-width:767px){
+.explore{
+    display:flex;
+    flex-direction:column;
+    gap:50px;
+    padding-left:50px;
+}
+}
+@media((min-width:768px) and (max-width:1024px)){
+.explore{
+    display:flex;
+    flex-direction:column;
+    gap:50px;
+    padding-left:200px;
+}
+}
+/*FQA*/
+.fqa{
+background-color: white;
+font-size:20px;
+margin:50px;
+text-align:left;
+padding:50px;
+border-radius: 20px;
+}
+.fqa h1{
+    text-align: center;
+}   
+/*last page*/
+.lastpage{
+display:flex;
+flex-direction: row;
+gap:100px;
+font-size:20px;
+padding-left:100px;
+background-color: #15757B;
+color:white;
+padding-top:50px;
+}
+.sectiono h3{
+    border:1px solid grey;
+    background-color: white;
+    color:black;
+    border-radius: 10px;
+}
+.sectiono a{
+    text-decoration: none;
+    color:white;
+}
